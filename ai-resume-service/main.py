@@ -8,6 +8,8 @@ from fastapi import FastAPI, File, HTTPException, UploadFile
 from processor import extract_text_from_pdf, process_resume
 
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Resume Screening Service")
 
 BASE_DIR = Path(__file__).resolve().parent
